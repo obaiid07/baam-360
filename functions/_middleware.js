@@ -1,6 +1,6 @@
 // Cloudflare Pages Function: serves index.html for clean URLs and injects per-page SEO tags, 301s and real 404 statuses.
 const SB_URL='https://mqpfsqokaydsztanpkhj.supabase.co',SB_KEY='sb_publishable_-vfCDMw3va6C-NOeXYZc5w_pidx_JiR'; // public values; override with env vars if you like
-const RESERVED=['admin','p','s','popular','newsletter','author'];
+const RESERVED=['admin','p','s','popular','newsletter','author','support'];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PL=l=>l==='ur'?'/ur/':'/';
 const rest=async(env,q)=>{try{const r=await fetch(`${env.SUPABASE_URL||SB_URL}/rest/v1/${q}`,{headers:{apikey:env.SUPABASE_ANON_KEY||SB_KEY},signal:AbortSignal.timeout(3500),cf:{cacheTtl:60,cacheEverything:true}});return r.ok?await r.json():null}catch(e){return null}};
