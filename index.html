@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 .tick span{display:inline-block;animation:mq 30s linear infinite;padding-inline-start:100%;font-weight:800;font-size:17px;color:#fff}.tick span a:hover{text-decoration:underline}@keyframes mq{to{transform:translateX(-100%)}}
 [dir=rtl] .tick span{animation-direction:reverse}
 @media(prefers-reduced-motion:reduce){.tick span{animation:none;padding:0}}
-header.m{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--ln);z-index:20}
+header.m{position:static;background:#fff;border-bottom:1px solid var(--ln);z-index:20}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
 .logo{font:800 30px var(--serif);letter-spacing:-.5px}.logo i{color:var(--or);font-style:normal}.logo small{display:block;font:400 12px var(--sans);color:var(--mut);letter-spacing:0}
 nav.c{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px}nav.c a{padding:5px 12px;border-radius:99px;font-weight:500;white-space:nowrap}nav.c a:hover,nav.c a.on{background:var(--or);color:#fff}
@@ -65,7 +65,7 @@ table.t{width:100%;border-collapse:collapse}.t td,.t th{border-bottom:1px solid 
 .ic,.ham{border:1px solid var(--ln);background:#fff;border-radius:50%;width:40px;height:40px;font-size:18px;cursor:pointer}.ham{display:block;border-radius:8px}
 #sbar{border-top:1px solid var(--ln);background:var(--sf);padding:10px 0}#sbar form{display:flex;gap:8px}#sbar input{flex:1}
 .dr{position:fixed;inset:0;z-index:40;background:#0008}.dr .pn{position:absolute;top:0;bottom:0;inset-inline-start:0;width:min(86vw,340px);background:#fff;overflow-y:auto;padding:16px}.dr .pn>a{display:block;padding:12px 8px;border-bottom:1px solid var(--ln);font-weight:600}
-@media(max-width:1100px){.dn{display:none}.ham{display:block}.top .tick{order:3;flex-basis:100%}}
+@media(max-width:1100px){.top .tick{order:3;flex-basis:100%}}
 @media(max-width:520px){.logo{font-size:22px}.logo svg{width:34px;height:34px}.logo small{display:none}.btn.sub{display:none}}
 .hero1{margin:24px 0}.hero1 .big{display:flex;position:relative;border-radius:var(--r);overflow:hidden;min-height:480px;background:var(--ink);color:#fff;align-items:flex-end}
 .cols2{display:grid;grid-template-columns:2fr 1fr;gap:32px}.lrow{display:grid;grid-template-columns:250px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--ln)}
@@ -116,6 +116,18 @@ table.t{width:100%;border-collapse:collapse}.t td,.t th{border-bottom:1px solid 
 .wxlink{background:none;border:0;padding:0;margin-top:3px;font-size:12px;color:#1d4ed8;text-decoration:underline;cursor:pointer;font-family:inherit}
 .dh{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);padding:16px 8px 4px;font-weight:600}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:8px}
 .btn.sub{white-space:nowrap}@media(max-width:1180px){.dn>a{padding:10px 8px;font-size:14px}.hd{gap:10px}}
+.gnav{background:#1F2328;color:#fff}.gn{display:flex;align-items:center;gap:10px;padding-top:0!important;padding-bottom:0!important}
+.gnav .dn{display:flex;flex:1;justify-content:flex-start;gap:0;overflow-x:auto;scrollbar-width:none;min-width:0}.gnav .dn::-webkit-scrollbar{display:none}
+.gnav .dn>a{flex:none;padding:12px 15px;font:700 19px var(--serif);color:#fff;border-bottom:4px solid transparent;border-inline-end:1px solid #3a4049}
+.gnav .dn>a:hover,.gnav .dn>a.on{color:#fff;border-bottom-color:var(--th)}
+.gnav .ham{flex:none;background:var(--or);color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:20px;margin:6px 0;display:block}
+#subnav{background:#2b3038;border-top:1px solid #3a4049}.subin a{color:#e5e7eb}.subin a b{color:#fff}.subin a:hover,.subin a.on{color:#fff;border-bottom-color:var(--th)}
+@media(max-width:600px){.gnav .dn>a{font-size:17px;padding:11px 12px}}
+.sup{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--ln);box-shadow:0 -8px 30px rgba(0,0,0,.18)}.sup-in{max-width:1000px;margin:0 auto;padding:14px 18px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}.sup b{font:800 20px var(--serif)}.sup p{margin:4px 0 0;color:var(--mut);font-size:14px}.sup-b{display:flex;gap:8px;flex:none}
+@media(max-width:600px){.sup-in{flex-direction:column;align-items:stretch}.sup-b .btn{flex:1}}body.sup-open .fab{bottom:160px}
+.spbox{margin:26px 0;padding:18px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}.spbox h2{font:700 20px var(--serif);margin:14px 0 4px}.spf,.spm,.spa{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.spf button,.spm button,.spa button{border:2px solid var(--ln);background:#fff;border-radius:10px;padding:10px 16px;font:600 16px var(--sans);cursor:pointer;color:var(--ink)}.spf button.on,.spa button.on{border-color:var(--or);background:#fff7ed}.spm button{background:var(--ink);color:#fff;border-color:var(--ink)}
+.spd{margin-top:10px}.spd pre{white-space:pre-wrap;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:12px;font:14px/1.6 var(--sans);margin:8px 0}
 .fab{position:fixed;inset-inline-end:16px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:30}.fab a{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px #0003;transition:transform .2s}.fab a:hover{transform:scale(1.1)}.fab svg{width:26px;height:26px;fill:#fff}@media(max-width:520px){.fab a{width:44px;height:44px}}
 .body a{color:var(--or);text-decoration:underline;text-underline-offset:3px;font-weight:500}.body a:hover{color:#b8430a}
 .body figure{margin:18px 0}.body figcaption{color:var(--mut);font-size:14px;text-align:center}.body video{width:100%;border-radius:8px;background:#000}.body .yt{position:relative;padding-top:56.25%;margin:18px 0;background:#000;border-radius:8px;overflow:hidden}.body .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.body .yt a{position:absolute;inset:0;color:#fff;display:flex;align-items:center;justify-content:center}
@@ -209,20 +221,21 @@ async function shell(inner,active){
  if(!CATS.length){const{data}=await sb.from('categories').select('*').eq('is_active',true).order('sort_order');CATS=data||[]}
  const social=[['WhatsApp',C.WHATSAPP_CHANNEL],['Facebook',C.FACEBOOK_URL],['X',C.X_URL]].filter(x=>x[1]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`).join(' ');
  $('#app').innerHTML=`<div class="top"><div class="w"><span>${new Date().toLocaleDateString(L==='ur'?'ur-PK':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</span><div class="tick" id="tick" hidden><b>${t('breaking')}</b><div class="tkw"><span id="tk"></span></div></div><span>${social} <button onclick="setLang('${L==='en'?'ur':'en'}')">${L==='en'?'اردو':'English'}</button></span></div></div>
- <header class="m"><div class="w"><div class="hd"><button class="ham" aria-label="Menu" aria-expanded="false" onclick="drawer(1)">☰</button>
+ <header class="m"><div class="w"><div class="hd">
  <a class="logo" href="${P()}" aria-label="BAAM 360">${LOGO}<span>BAAM <i>360</i><small>${L==='ur'?'علم بغیر سرحدوں کے':'Knowledge Without Borders'}</small></span></a>
- <nav class="dn" aria-label="Main"><a href="${P()}" class="${active==='home'?'on':''}">${t('home')}</a>${CATS.slice(0,7).map(c=>`<a href="${P()}${c.slug}" class="${active===c.slug?'on':''}">${esc(cn(c))}</a>`).join('')}</nav>
  <div class="acts"><button class="ic" aria-label="${t('search')}" onclick="srch()">⌕</button><button class="btn sub" onclick="pushSub()">🔔 ${t('sub')}</button></div></div></div>
- <div id="sbar" hidden><div class="w"><form onsubmit="event.preventDefault();go(P()+'s/'+encodeURIComponent(this.q.value))"><input name="q" required aria-label="${t('search')}" placeholder="${t('search')}…"><button class="btn">${t('search')}</button></form></div></div><div id="subnav"></div></header>
+ <div id="sbar" hidden><div class="w"><form onsubmit="event.preventDefault();go(P()+'s/'+encodeURIComponent(this.q.value))"><input name="q" required aria-label="${t('search')}" placeholder="${t('search')}…"><button class="btn">${t('search')}</button></form></div></div>
+ <nav class="gnav" aria-label="Main"><div class="w gn"><div class="dn">${CATS.slice(0,7).map((c,i)=>`<a href="${P()}${c.slug}" class="${active===c.slug||(active==='home'&&i===0)?'on':''}">${esc(cn(c))}</a>`).join('')}</div><button class="ham" aria-label="Menu" aria-expanded="false" onclick="drawer(1)">☰</button></div></nav>
+ <div id="subnav"></div></header>
  <div class="dr" id="dr" hidden onclick="if(event.target===this)drawer(0)"><div class="pn"><div class="f" style="justify-content:space-between;align-items:center"><b class="logo" style="font-size:22px">BAAM <i>360</i></b><button class="ic" aria-label="Close" onclick="drawer(0)">✕</button></div>
  <form class="dsr" onsubmit="event.preventDefault();drawer(0);go(P()+'s/'+encodeURIComponent(this.q.value))"><input name="q" required placeholder="${t('search')}…" aria-label="${t('search')}"><button class="btn">⌕</button></form>
  <div class="accr"><a href="${P()}">${t('home')}</a></div>${CATS.slice(0,7).map(drawerCat).join('')}${CATS.length>7?`<div class="dh">${L==='ur'?'مزید زمرے':'More categories'}</div>`+CATS.slice(7).map(drawerCat).join(''):''}
- <a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a><a href="${P()}newsletter">${t('sub')}</a>
+ <a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a><a href="${P()}support">❤ ${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</a><a href="${P()}newsletter">${t('sub')}</a>
  <p><button class="btn g" onclick="setLang('${L==='en'?'ur':'en'}')">${L==='en'?'اردو':'English'}</button></p></div></div>
  <div id="secband"></div>
  <main class="w" id="main">${adSlot('header')}${inner}</main>
  <footer><div class="w"><div class="cols"><div><div class="logo">BAAM <i>360</i></div><p class="meta">${L==='ur'?'علم بغیر سرحدوں کے':'Knowledge Without Borders'} — ${L==='ur'?'انگریزی اور اردو میں خبریں، تعلیم اور معلومات۔':'News, education and knowledge in English and Urdu.'}</p><p class="follow">${social}</p></div>
- <div><h5>${L==='ur'?'ادارہ':'Company'}</h5><ul><li><a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a></li><li><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a></li><li><a href="${P()}p/editorial-policy">${L==='ur'?'ادارتی پالیسی':'Editorial Policy'}</a></li><li><a href="${P()}p/corrections">${L==='ur'?'اصلاحات':'Corrections'}</a></li></ul></div>
+ <div><h5>${L==='ur'?'ادارہ':'Company'}</h5><ul><li><a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a></li><li><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a></li><li><a href="${P()}p/editorial-policy">${L==='ur'?'ادارتی پالیسی':'Editorial Policy'}</a></li><li><a href="${P()}p/corrections">${L==='ur'?'اصلاحات':'Corrections'}</a></li><li><a href="${P()}support"><b>❤ ${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</b></a></li></ul></div>
  <div><h5>${L==='ur'?'قانونی':'Legal'}</h5><ul><li><a href="${P()}p/privacy">${L==='ur'?'پرائیویسی پالیسی':'Privacy Policy'}</a></li><li><a href="${P()}p/disclaimer">${L==='ur'?'دستبرداری':'Disclaimer'}</a></li><li><a href="${P()}p/terms">${L==='ur'?'شرائط':'Terms and Conditions'}</a></li></ul></div>
  <div><h5>${L==='ur'?'مزید':'Explore'}</h5><ul><li><a href="${P()}">${t('latest')}</a></li><li><a href="${P()}popular">${t('trend')}</a></li><li><a href="${P()}newsletter">${L==='ur'?'نیوز لیٹر':'Newsletter'}</a></li></ul></div></div>
  ${adSlot('footer')}<p class="meta">© ${new Date().getFullYear()} BAAM 360</p></div></footer>${fab()}`;
@@ -359,11 +372,19 @@ async function admin(sub){await shell('<p>…</p>');const{data:{session}}=await 
  ME=session.user;ROLES=((await sb.from('user_roles').select('role').eq('user_id',ME.id)).data||[]).map(r=>r.role);
  if(!ROLES.length){$('#main').innerHTML='<p class="art">This account has no staff role. Ask the Main Admin to assign one.</p>';return}
  const ed=ROLES.some(r=>['main_admin','editor'].includes(r));
- const nav=`<aside><b>${esc(ME.email)}</b><br><small>${ROLES.join(', ')}</small><a href="/admin">Dashboard</a><a href="/admin/profile">My profile</a>${ROLES.includes('main_admin')?'<a href="/admin/live">Live</a>':''}${ROLES.some(r=>['main_admin','editor','author'].includes(r))?'<a href="/admin/sources">News sources &amp; AI drafts</a>':''}<a href="/admin/posts">All articles</a>${ROLES.includes('main_admin')?'<a href="/admin/scripts">Site-wide scripts</a>':''}${ROLES.some(r=>['main_admin','editor','seo_manager'].includes(r))?'<a href="/admin/sitemap">Sitemap</a>':''}<a href="/admin/new">New article</a>${ROLES.includes('main_admin')?'<a href="/admin/pages">Pages (About, Privacy…)</a>':''}${ROLES.includes('moderator')||ROLES.includes('main_admin')?'<a href="/admin/comments">Comments</a>':''}<a href="#" onclick="sb.auth.signOut().then(()=>go('/admin'));return false">Sign out</a></aside>`;
+ const nav=`<aside><b>${esc(ME.email)}</b><br><small>${ROLES.join(', ')}</small><a href="/admin">Dashboard</a><a href="/admin/profile">My profile</a>${ROLES.includes('main_admin')?'<a href="/admin/live">Live</a><a href="/admin/support">Support us</a>':''}${ROLES.some(r=>['main_admin','editor','author'].includes(r))?'<a href="/admin/sources">News sources &amp; AI drafts</a>':''}<a href="/admin/posts">All articles</a>${ROLES.includes('main_admin')?'<a href="/admin/scripts">Site-wide scripts</a>':''}${ROLES.some(r=>['main_admin','editor','seo_manager'].includes(r))?'<a href="/admin/sitemap">Sitemap</a>':''}<a href="/admin/new">New article</a>${ROLES.includes('main_admin')?'<a href="/admin/pages">Pages (About, Privacy…)</a>':''}${ROLES.includes('moderator')||ROLES.includes('main_admin')?'<a href="/admin/comments">Comments</a>':''}<a href="#" onclick="sb.auth.signOut().then(()=>go('/admin'));return false">Sign out</a></aside>`;
  let body='';
  if(sub==='new'||sub?.startsWith('edit/'))return editor(nav,sub.split('/')[1],ed);
  if(sub?.startsWith('pages/')&&ROLES.includes('main_admin'))return pageEd(nav,sub.split('/')[1]);
- if(sub==='live'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','live').maybeSingle(),v=(sv&&sv.value)||{};
+ if(sub==='support'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','support').maybeSingle(),v=(sv&&sv.value)||{},lk=v.links||{};
+  const K=[['m1','Monthly $1'],['m2','Monthly $2'],['m5','Monthly $5'],['m10','Monthly $10'],['o1','One time $1'],['o2','One time $2'],['o5','One time $5'],['o10','One time $10'],['y10','Yearly $10'],['y20','Yearly $20'],['y30','Yearly $30'],['y40','Yearly $40']];
+  body=`<h2>Support us</h2><p class="meta" style="max-width:720px">Readers see a small "Support us / Not now" pop-up at the bottom after about 20 seconds (once per visit, and not again for 14 days after "Not now"). "Support us" opens the <a href="/support" target="_blank">/support</a> page. The page text can be edited in Admin &rarr; Pages (page "support"). <b>Card numbers are never typed on this site:</b> card payment opens your payment provider's own secure page. The pop-up only appears when at least one payment method below is filled in.</p>
+  <label><input type="checkbox" id="spon" ${v.on?'checked':''}> Show the pop-up and the support page to readers</label>
+  <h3>Bank transfer details</h3><textarea id="spbk" rows="6" placeholder="Account title:&#10;Bank:&#10;IBAN / account number:&#10;SWIFT / BIC:&#10;Branch:">${esc(v.bank||'')}</textarea>
+  <h3>Card payment links</h3><p class="meta">One link per option, created in your payment provider (for example a payment link or subscription link). Leave an option empty if you do not offer it.</p>
+  <div style="display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">${K.map(k=>`<label>${k[1]}<input id="sl_${k[0]}" placeholder="https://…" value="${esc(lk[k[0]]||'')}" style="width:100%"></label>`).join('')}</div>
+  <h3>Note shown with the bank details</h3><textarea id="spnt" rows="2" placeholder="e.g. After sending, email the receipt to us so we can thank you.">${esc(v.note||'')}</textarea><p><button class="btn" onclick="saveSupport()">Save</button></p>`}
+ else if(sub==='live'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','live').maybeSingle(),v=(sv&&sv.value)||{};
   body=`<h2>Live</h2><p class="meta" style="max-width:720px">The <b>Live</b> section sits at the top of the home page, in place of the featured story. It disappears by itself when nothing is live.</p>
   <h3>1. Manual link</h3><label><input type="checkbox" id="lvon" ${v.on?'checked':''}> Show this live stream now</label><div style="display:grid;gap:8px;max-width:560px;margin:8px 0"><input id="lvu" placeholder="YouTube live link (watch?v=… or youtu.be/… or /live/…)" value="${esc(v.url||'')}"><input id="lvtt" maxlength="120" placeholder="Title shown above the player" value="${esc(v.title||'')}"></div>
   <h3>2. Automatic (optional)</h3><p class="meta" style="max-width:720px">One channel per line: <b>Name | channel ID</b> (the ID starts with UC…; on YouTube open the channel, About, Share, Copy channel ID). When any of these channels goes live it appears here on its own. This needs a free YouTube Data API key saved in Cloudflare as <b>YT_API_KEY</b>; the check runs every 30 minutes and up to 2 channels fit the free quota. Only use channels that allow embedding.</p>
@@ -452,6 +473,35 @@ async function srcDraft(){const ids=[...document.querySelectorAll('.sk:checked')
 async function liveSave(){const ch=$('#lvc').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a.length>=2&&/^UC[\w-]{20,}$/.test(a[1])).map(a=>({name:a[0].slice(0,40)||'Live',id:a[1]})).slice(0,2),url=$('#lvu').value.trim();
  if(url&&!/(?:v=|youtu\.be\/|\/live\/|\/embed\/|\/shorts\/)[\w-]{11}/.test(url))return toast('That does not look like a YouTube link',1);
  const{error}=await sb.from('site_settings').upsert({key:'live',value:{on:$('#lvon').checked,url,title:$('#lvtt').value.trim(),channels:ch}},{onConflict:'key'});error?toast(error.message,1):toast('Saved ✓ — the home page updates within 2 minutes')}
+const SUPDEF={en:{t:'Support BAAM 360',b:'<p>We are not a business empire, and we are not a company with millions of dollars behind us. BAAM 360 is a small, independent English and Urdu magazine, and it relies on its readers.</p><p>Every article stays free to read for everyone. If you value what we publish and can spare a little, your support helps us keep writing, pay for the running of the website, and bring you more news, explainers and analysis.</p><p>Supporting us is completely voluntary. Whether you give or not, you are always welcome here.</p>'},
+ ur:{t:'بام 360 کا ساتھ دیں',b:'<p>ہم کوئی کاروباری سلطنت نہیں ہیں اور نہ ہی ہمارے پیچھے لاکھوں ڈالر کی کوئی کمپنی ہے۔ بام 360 ایک چھوٹا، آزاد انگریزی اور اردو میگزین ہے اور اس کا انحصار اپنے قارئین پر ہے۔</p><p>ہر مضمون سب کے لیے مفت رہتا ہے۔ اگر آپ ہماری تحریریں پسند کرتے ہیں اور تھوڑا حصہ ڈال سکتے ہیں تو آپ کا ساتھ ہمیں لکھتے رہنے، ویب سائٹ کے اخراجات پورے کرنے اور آپ تک مزید خبریں، وضاحتیں اور تجزیے پہنچانے میں مدد دیتا ہے۔</p><p>ہمارا ساتھ دینا مکمل طور پر اختیاری ہے۔ آپ دیں یا نہ دیں، آپ کا یہاں ہمیشہ خیرمقدم ہے۔</p>'}};
+const SUPAMT={m:[1,2,5,10],o:[1,2,5,10],y:[10,20,30,40]};
+async function supInit(){if(window.__supDone)return;window.__supDone=1;try{const{data}=await sb.from('site_settings').select('value').eq('key','support').maybeSingle(),v=(data&&data.value)||{};
+ if(!v.on||!(v.bank||Object.values(v.links||{}).some(Boolean)))return;const st=JSON.parse(localStorage.getItem('gk_sup')||'null');if(st&&Date.now()<st.until)return;setTimeout(supShow,20000)}catch(e){}}
+function supShow(){if(sessionStorage.getItem('gk_sup_s')||/^\/(ur\/)?(admin|support)/.test(location.pathname)||document.getElementById('sup'))return;sessionStorage.setItem('gk_sup_s','1');
+ const d=document.createElement('div');d.id='sup';d.className='sup';d.setAttribute('role','dialog');d.setAttribute('aria-label','Support');
+ d.innerHTML=`<div class="sup-in"><div><b>${L==='ur'?'بام 360 کی مدد کریں':'Support BAAM 360'}</b><p>${L==='ur'?'ہماری خبریں سب کے لیے مفت ہیں اور اس کا انحصار آپ جیسے قارئین پر ہے۔ کیا آپ ہمارا ساتھ دیں گے؟':'Our journalism is free for everyone because readers like you keep it going. Would you support us?'}</p></div><div class="sup-b"><button class="btn" onclick="supYes()">${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</button><button class="btn g" onclick="supClose(14)">${L==='ur'?'ابھی نہیں':'Not now'}</button></div></div>`;
+ document.body.append(d);document.body.classList.add('sup-open')}
+function supClose(days){const d=document.getElementById('sup');if(d)d.remove();document.body.classList.remove('sup-open');localStorage.setItem('gk_sup',JSON.stringify({until:Date.now()+days*864e5}))}
+function supYes(){supClose(60);go(P()+'support')}
+async function supportPage(){await shell('<p>Loading…</p>');const[{data:pg},{data:st}]=await Promise.all([sb.from('static_pages').select('*').eq('slug','support').maybeSingle(),sb.from('site_settings').select('value').eq('key','support').maybeSingle()]);
+ const v=(st&&st.value)||{},ur=L==='ur',d=SUPDEF[ur?'ur':'en'],title=(ur&&pg&&pg.title_ur)||(pg&&!ur&&pg.title_en)||d.t,body=(ur&&pg&&pg.body_ur)||(!ur&&pg&&pg.body_en)||d.b;
+ window.__spv=v;window.__sp={f:'m',a:5};setMeta(title+' — BAAM 360',ur?'بام 360 کا ساتھ دیں۔':'Support independent journalism at BAAM 360.');
+ $('#main').innerHTML=`<div class="art"><h1>${esc(title)}</h1><div class="body">${linkify(clean(body))}</div><div class="spbox">
+  <h2>${ur?'کتنی بار؟':'How often?'}</h2><div class="spf">${[['m',ur?'ماہانہ':'Monthly'],['o',ur?'ایک بار':'One time'],['y',ur?'سالانہ':'Yearly']].map(x=>`<button data-f="${x[0]}" onclick="supSel('${x[0]}')">${x[1]}</button>`).join('')}</div>
+  <h2>${ur?'رقم (امریکی ڈالر)':'Amount (US dollars)'}</h2><div class="spa" id="spa"></div>
+  <h2>${ur?'آپ کیسے ادا کرنا چاہیں گے؟':'How would you like to pay?'}</h2><div class="spm"><button onclick="supCard()">💳 ${ur?'کارڈ سے ادائیگی':'Card payment'}</button><button onclick="supBank()">🏦 ${ur?'بینک ٹرانسفر':'Bank transfer'}</button></div><div class="spd" id="spd"></div>
+  <p class="meta" style="font-size:13px">${ur?'آپ کا تعاون اختیاری ہے اور اس سے مضامین پڑھنے میں کوئی فرق نہیں پڑتا۔':'Support is voluntary. Reading BAAM 360 stays free either way.'}</p></div></div>`;supSel('m',5)}
+function supSel(f,a){const s=window.__sp;s.f=f;const am=SUPAMT[f];s.a=am.includes(a)?a:am[1];const ur=L==='ur',per={m:ur?' / ماہ':' / month',o:'',y:ur?' / سال':' / year'}[f];
+ document.querySelectorAll('.spf button').forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+ $('#spa').innerHTML=am.map(x=>`<button class="${x===s.a?'on':''}" onclick="supSel('${f}',${x})">$${x}${per}</button>`).join('');$('#spd').innerHTML=''}
+function supCard(){const s=window.__sp,u=((window.__spv||{}).links||{})[s.f+s.a],ur=L==='ur';if(u){window.open(u,'_blank','noopener');return}
+ $('#spd').innerHTML=`<p>${ur?'کارڈ سے ادائیگی ابھی اس رقم کے لیے چالو نہیں۔ براہِ کرم بینک ٹرانسفر استعمال کریں یا کچھ دیر بعد دوبارہ آئیں۔':'Card payment is not switched on for this amount yet. Please use bank transfer, or come back soon.'}</p>`}
+function supBank(){const s=window.__sp,v=window.__spv||{},ur=L==='ur',w={m:ur?'ہر ماہ':'every month',o:ur?'ایک بار':'one time',y:ur?'ہر سال':'every year'}[s.f];
+ if(!v.bank){$('#spd').innerHTML=`<p>${ur?'بینک کی تفصیلات جلد شامل کی جائیں گی۔':'Bank details will be added soon.'}</p>`;return}
+ $('#spd').innerHTML=`<p><b>${ur?'منتخب':'You chose'}: $${s.a} ${w}</b></p><pre id="spbk">${esc(v.bank)}</pre><button class="btn g" onclick="navigator.clipboard.writeText(document.getElementById('spbk').textContent).then(()=>toast('Copied ✓'))">${ur?'تفصیلات کاپی کریں':'Copy details'}</button>${v.note?`<p class="meta">${esc(v.note)}</p>`:''}`}
+async function saveSupport(){const links={};['m1','m2','m5','m10','o1','o2','o5','o10','y10','y20','y30','y40'].forEach(k=>{const u=$('#sl_'+k).value.trim();if(u){if(!/^https:\/\//.test(u))links._bad=k;else links[k]=u}});if(links._bad)return toast('Card links must start with https://',1);
+ const{error}=await sb.from('site_settings').upsert({key:'support',value:{on:$('#spon').checked,bank:$('#spbk').value.trim(),note:$('#spnt').value.trim(),links}},{onConflict:'key'});error?toast(error.message,1):toast('Saved ✓')}
 async function login(e){e.preventDefault();const{error}=await sb.auth.signInWithPassword({email:e.target.e.value,password:e.target.p.value});if(error)return toast(error.message,1);route()}
 async function cmod(id,s){const{error}=await sb.from('comments').update({status:s}).eq('id',id);error?toast(error.message,1):(toast('Updated'),route())}
 let dirty=false;addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
@@ -523,6 +573,7 @@ async function route(){document.body.style.overflow='';applyTheme(null);
  if(!seg.length){R.type='home';return home()}
  if(isAd)return admin(seg.slice(1).join('/'));
  if(seg[0]==='p'&&seg.length===2)return page(seg[1]);
+ if(seg[0]==='support'&&seg.length===1)return supportPage();
  if(seg[0]==='author'&&seg.length===2)return authorPage(seg[1]);
  if(seg[0]==='s')return search(seg[1]||q.get('q')||'');
  if(seg[0]==='popular'){R.type='home';return home()}
@@ -536,6 +587,6 @@ addEventListener('popstate',route);addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank')return;
  const h=a.getAttribute('href');if(!h.startsWith('/')||h.startsWith('//')||/\.[a-z0-9]+$/i.test(h.split('?')[0]))return;e.preventDefault();if(a.closest('.dr'))drawer(0);
  if(h===location.pathname+location.search){window.scrollTo(0,0);return}history.pushState(null,'',h);route()});
-route();
+route();supInit();
 </script>
 </body></html>
