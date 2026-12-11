@@ -98,3 +98,8 @@ export async function onRequestPost({ request, env }) {
     });
   }
 }
+export function onRequestGet() {
+  return new Response("BAAM 360 Safepay endpoint is active", {
+    status: 200
+  });
+}
