@@ -9,11 +9,10 @@ Rules:
 - Attribute facts to the source by name (for example "according to Dawn") and finish with a "Sources" section containing <a href> links to the provided items.
 - If the items are thin, or disagree, say what is confirmed and what is not. Prefer a short accurate article (250 to 450 words) over padding.
 - Neutral, factual tone. Accurate headline, no clickbait or sensational words.
-- Write the same article in natural Urdu as well (not word-for-word).
-- SEO: seo_title at most 60 characters, meta_description at most 155 characters, slug in lowercase English words joined by hyphens (the Urdu slug is the same slug plus "-ur"), excerpt of 1 to 2 sentences, 3 to 6 tags.
+- SEO: seo_title at most 60 characters, meta_description at most 155 characters, slug in lowercase English words joined by hyphens , excerpt of 1 to 2 sentences, 3 to 6 tags.
 - needs_review: a list of the specific facts or claims the human editor must verify before publishing.
 Return ONLY valid JSON in exactly this shape:
-{"en":{"title":"","slug":"","excerpt":"","body_html":"","seo_title":"","meta_description":""},"ur":{"title":"","slug":"","excerpt":"","body_html":"","seo_title":"","meta_description":""},"tags":[],"needs_review":[]}
+{"en":{"title":"","slug":"","excerpt":"","body_html":"","seo_title":"","meta_description":""},"tags":[],"needs_review":[]}
 body_html may use only <p>, <h2>, <ul>, <li> and <a href="...">.`;
 const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
 const slugOk=s=>/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s);
