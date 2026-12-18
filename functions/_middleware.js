@@ -17,6 +17,7 @@ export async function onRequest({request,env,next}){
  if(/\.pages\.dev$/i.test(url.hostname))return Response.redirect((env.SITE_URL||'https://baam360.online').replace(/\/$/,'')+url.pathname+url.search,301); // one official domain only
  if(request.method!=='GET'||/\.[a-z0-9]+$/i.test(url.pathname))return next();
  if(url.pathname.startsWith('/api/'))return next();
+ if(/^\/ur(\/|$)/.test(url.pathname))return Response.redirect(url.origin+(url.pathname.replace(/^\/ur(?=\/|$)/,'')||'/')+url.search,301); // one article language; readers translate the site
  if(/^\/google[0-9a-f]{10,}(\.html)?$/i.test(url.pathname))return next(); // Google Search Console verification file (with or without .html)
  const base=(env.SITE_URL||url.origin).replace(/\/$/,'');
  let upFail=false;const R=async q=>{const x=await rest(env,q);if(x===null){upFail=true;return[]}return x};
