@@ -8,7 +8,7 @@ export async function onRequestGet({request,env}){
  const E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
  const u=(p,d)=>`<url><loc>${E(base+p)}</loc>${d?`<lastmod>${d.slice(0,10)}</lastmod>`:''}</url>`;
  const ids=[...new Set(tr.filter(r=>vis(r.posts)).map(r=>r.posts.author_id))].filter(Boolean);const au=ids.length?await q('profiles?select=slug&id=in.('+ids.join(',')+')'):[];
- const list=[u('/'),u('/ur/'),...cats.flatMap(c=>[u('/'+c.slug),u('/ur/'+c.slug)]),...au.filter(x=>x.slug).flatMap(x=>[u('/author/'+x.slug),u('/ur/author/'+x.slug)]),...subs.flatMap(x=>x.categories?[u('/'+x.categories.slug+'/'+x.slug),u('/ur/'+x.categories.slug+'/'+x.slug)]:[]),...['about','contact','privacy','disclaimer','terms','editorial-policy','corrections'].map(s=>u('/p/'+s)),
-  ...tr.filter(r=>vis(r.posts)&&r.posts.categories).map(r=>u((r.lang==='ur'?'/ur/':'/')+r.posts.categories.slug+'/'+encodeURIComponent(r.slug),r.updated_at))];
+ const list=[u('/'),...cats.flatMap(c=>[u('/'+c.slug)]),...au.filter(x=>x.slug).flatMap(x=>[u('/author/'+x.slug)]),...subs.flatMap(x=>x.categories?[u('/'+x.categories.slug+'/'+x.slug)]:[]),...['about','contact','privacy','disclaimer','terms','editorial-policy','corrections'].map(s=>u('/p/'+s)),
+  ...tr.filter(r=>vis(r.posts)&&r.posts.categories&&r.lang==='en').map(r=>u((r.lang==='ur'?'/ur/':'/')+r.posts.categories.slug+'/'+encodeURIComponent(r.slug),r.updated_at))];
  return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.join('\n')}\n</urlset>`,{headers:{'content-type':'application/xml; charset=utf-8','cache-control':'public, max-age=900'}});
 }
