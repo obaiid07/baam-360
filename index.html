@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--or:#E8590C;--ink:#1F2328;--mut:#5f6670;--bg:#fff;--sf:#F3F4F6;--ln:#e4e6ea;--r:10px;--serif:'Source Serif 4',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif}
-[dir=rtl]{--serif:'Noto Nastaliq Urdu',serif;--sans:'Noto Nastaliq Urdu',sans-serif;line-height:2}
+html[lang=ur][dir=rtl]{--serif:'Noto Nastaliq Urdu',serif;--sans:'Noto Nastaliq Urdu',sans-serif;line-height:2}html[dir=rtl]:not([lang=ur]){line-height:1.7}
 *{box-sizing:border-box}body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:var(--bg)}
 a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 :focus-visible{outline:2px solid var(--or);outline-offset:2px}
@@ -128,6 +128,8 @@ table.t{width:100%;border-collapse:collapse}.t td,.t th{border-bottom:1px solid 
 .spbox{margin:26px 0;padding:18px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}.spbox h2{font:700 20px var(--serif);margin:14px 0 4px}.spf,.spm,.spa{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
 .spf button,.spm button,.spa button{border:2px solid var(--ln);background:#fff;border-radius:10px;padding:10px 16px;font:600 16px var(--sans);cursor:pointer;color:var(--ink)}.spf button.on,.spa button.on{border-color:var(--or);background:#fff7ed}.spm button{background:var(--ink);color:#fff;border-color:var(--ink)}
 .spd{margin-top:10px}.spd pre{white-space:pre-wrap;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:12px;font:14px/1.6 var(--sans);margin:8px 0}
+.lgm{position:fixed;inset:0;background:#0008;z-index:70;display:flex;align-items:center;justify-content:center}.lgp{background:#fff;border-radius:14px;padding:16px;width:min(94vw,540px);max-height:86vh;overflow:auto}.lgh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.lgg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.lgg button{border:1px solid var(--ln);background:#fff;border-radius:10px;padding:10px;text-align:start;cursor:pointer;display:flex;flex-direction:column;font:inherit}.lgg button.on{border-color:var(--or);background:#fff7ed}.lgg small{color:var(--mut)}
+#google_translate_element{display:none}.goog-te-banner-frame,iframe.skiptranslate,.goog-te-gadget{display:none!important}body{top:0!important}.goog-tooltip{display:none!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 .fab{position:fixed;inset-inline-end:16px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:30}.fab a{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px #0003;transition:transform .2s}.fab a:hover{transform:scale(1.1)}.fab svg{width:26px;height:26px;fill:#fff}@media(max-width:520px){.fab a{width:44px;height:44px}}
 .body a{color:var(--or);text-decoration:underline;text-underline-offset:3px;font-weight:500}.body a:hover{color:#b8430a}
 .body figure{margin:18px 0}.body figcaption{color:var(--mut);font-size:14px;text-align:center}.body video{width:100%;border-radius:8px;background:#000}.body .yt{position:relative;padding-top:56.25%;margin:18px 0;background:#000;border-radius:8px;overflow:hidden}.body .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.body .yt a{position:absolute;inset:0;color:#fff;display:flex;align-items:center;justify-content:center}
@@ -142,14 +144,14 @@ table.t{width:100%;border-collapse:collapse}.t td,.t th{border-bottom:1px solid 
 // FACEBOOK_URL: paste your Facebook page link between the quotes when it is ready; the Facebook icon then appears automatically.
 window.CFG={SUPABASE_URL:'https://mqpfsqokaydsztanpkhj.supabase.co',SUPABASE_ANON_KEY:'sb_publishable_-vfCDMw3va6C-NOeXYZc5w_pidx_JiR',GOOGLE_ADSENSE_CLIENT_ID:'ca-pub-5570066949456083',GOOGLE_ANALYTICS_ID:'',WEBSITE_DOMAIN:'',VAPID_PUBLIC_KEY:'BDj4Fjl9IIuWLSVNeFnJzJzd6ld31iwNaIOWa0uZ3B79YmT3xoEQ8_Kh9mInik3ps_Swm1n-UZyarf8zTsa7Ni8',WHATSAPP_CHANNEL:'https://whatsapp.com/channel/0029VbEczRe0AgW8DkoZjZ41',FACEBOOK_URL:'https://www.facebook.com/share/1DZYNtGmEs/',X_URL:'https://x.com/ObaiidKhalid'};
 </script>
-<div id="app"><div class="boot"><b>BAAM <i>360</i></b></div></div><div id="toast" role="status"></div>
+<div id="app"><div class="boot"><b>BAAM <i>360</i></b></div></div><div id="toast" role="status"></div><div id="google_translate_element"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
 <script>
 const C=CFG,$=s=>document.querySelector(s);
 const LOGO='<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#E8590C"/><circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-width="3.5"/><ellipse cx="32" cy="32" rx="8" ry="19" fill="none" stroke="#fff" stroke-width="3"/><path d="M13 32h38" stroke="#fff" stroke-width="3"/><circle cx="49" cy="15" r="5" fill="#1F2328"/></svg>';
 const sb=supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY);
-let L=localStorage.getItem('gk_lang')||'en',CATS=[],ME=null,ROLES=[];
+let L='en',CATS=[],ME=null,ROLES=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const T={en:{home:'Home',search:'Search',latest:'Latest articles',all:'View all',read:'Read more',by:'By',sub:'Subscribe',email:'Your email',empty:'No published articles yet.',news:'Get a notification for every new article',consent:'By subscribing you agree to receive notifications or emails. You can stop them any time.',views:'views',min:'min read',related:'Related articles',cm:'Comments',send:'Send',name:'Name',msg:'Message',subj:'Subject',trend:'Most read',breaking:'Breaking',tr:'Showing the English version (no translation available).'},
 ur:{home:'ہوم',search:'تلاش',latest:'تازہ ترین مضامین',all:'سب دیکھیں',read:'مزید پڑھیں',by:'از',sub:'سبسکرائب',email:'آپ کا ای میل',empty:'ابھی کوئی شائع شدہ مضمون نہیں۔',news:'ہر نئے مضمون کی اطلاع حاصل کریں',consent:'سبسکرائب کرنے پر آپ نوٹیفیکیشن یا ای میل وصول کرنے سے اتفاق کرتے ہیں۔ آپ جب چاہیں انہیں بند کر سکتے ہیں۔',views:'مشاہدات',min:'منٹ مطالعہ',related:'متعلقہ مضامین',cm:'تبصرے',send:'بھیجیں',name:'نام',msg:'پیغام',subj:'موضوع',trend:'سب سے زیادہ پڑھے گئے',breaking:'بریکنگ',tr:'اردو ترجمہ دستیاب نہیں؛ انگریزی ورژن دکھایا جا رہا ہے۔'}};
@@ -196,7 +198,7 @@ function go(path){history.pushState(null,'',path);route()}
 async function ensureCats(){if(!CATS.length){const{data}=await sb.from('categories').select('*').eq('is_active',true).order('sort_order');CATS=data||[];const r=await sb.from('subcategories').select('*').order('sort_order');SUBS=r.data||[]}}
 async function notFound(){await shell(`<div style="padding:70px 0;text-align:center"><h1 style="font:800 44px var(--serif)">404</h1><p>${L==='ur'?'صفحہ نہیں ملا۔':'Page not found.'}</p><a class="btn" href="${P()}">${t('home')}</a></div>`);setMeta('404 — BAAM 360','',null,{noindex:1})}
 function mt(k,v,val){let e=document.head.querySelector(`meta[${k}="${v}"]`);if(!val){e&&e.remove();return}if(!e){e=document.createElement('meta');e.setAttribute(k,v);document.head.append(e)}e.content=val}
-function setMeta(title,desc,extra,o){o=o||{};document.title=title;const url=BASE()+(o.path||location.pathname);
+function setMeta(title,desc,extra,o){o=o||{};trHook();document.title=title;const url=BASE()+(o.path||location.pathname);
  mt('name','description',desc);$('#canon').href=url;mt('name','robots',o.noindex?'noindex,nofollow':'');
  mt('property','og:title',title);mt('property','og:description',desc);mt('property','og:url',url);mt('property','og:type',o.type||'website');mt('property','og:site_name','BAAM 360');mt('property','og:locale',L==='ur'?'ur_PK':'en_US');mt('property','og:image',o.img||'');
  mt('name','twitter:card',o.img?'summary_large_image':'summary');mt('name','twitter:title',title);mt('name','twitter:description',desc);mt('name','twitter:image',o.img||'');
@@ -220,10 +222,10 @@ function loadAds(){}
 async function shell(inner,active){
  if(!CATS.length){const{data}=await sb.from('categories').select('*').eq('is_active',true).order('sort_order');CATS=data||[]}
  const social=[['WhatsApp',C.WHATSAPP_CHANNEL],['Facebook',C.FACEBOOK_URL],['X',C.X_URL]].filter(x=>x[1]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${x[0]}</a>`).join(' ');
- $('#app').innerHTML=`<div class="top"><div class="w"><span>${new Date().toLocaleDateString(L==='ur'?'ur-PK':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</span><div class="tick" id="tick" hidden><b>${t('breaking')}</b><div class="tkw"><span id="tk"></span></div></div><span>${social} <button onclick="setLang('${L==='en'?'ur':'en'}')">${L==='en'?'اردو':'English'}</button></span></div></div>
+ $('#app').innerHTML=`<div class="top"><div class="w"><span>${new Date().toLocaleDateString(L==='ur'?'ur-PK':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</span><div class="tick" id="tick" hidden><b>${t('breaking')}</b><div class="tkw"><span id="tk"></span></div></div><span>${social} <button onclick="langMenu()">🌐 ${(localStorage.getItem('gk_tr')||'en').toUpperCase()}</button></span></div></div>
  <header class="m"><div class="w"><div class="hd">
- <a class="logo" href="${P()}" aria-label="BAAM 360">${LOGO}<span>BAAM <i>360</i><small>${L==='ur'?'علم بغیر سرحدوں کے':'Knowledge Without Borders'}</small></span></a>
- <div class="acts"><button class="ic" aria-label="${t('search')}" onclick="srch()">⌕</button><button class="btn sub" onclick="pushSub()">🔔 ${t('sub')}</button></div></div></div>
+ <a class="logo notranslate" translate="no" href="${P()}" aria-label="BAAM 360">${LOGO}<span>BAAM <i>360</i><small>${L==='ur'?'علم بغیر سرحدوں کے':'Knowledge Without Borders'}</small></span></a>
+ <div class="acts"><button class="ic" aria-label="${t('search')}" onclick="srch()">⌕</button><button class="ic" aria-label="Language" onclick="langMenu()">🌐</button><button class="btn sub" onclick="pushSub()">🔔 ${t('sub')}</button></div></div></div>
  <div id="sbar" hidden><div class="w"><form onsubmit="event.preventDefault();go(P()+'s/'+encodeURIComponent(this.q.value))"><input name="q" required aria-label="${t('search')}" placeholder="${t('search')}…"><button class="btn">${t('search')}</button></form></div></div>
  <nav class="gnav" aria-label="Main"><div class="w gn"><div class="dn">${CATS.slice(0,7).map((c,i)=>`<a href="${P()}${c.slug}" class="${active===c.slug||(active==='home'&&i===0)?'on':''}">${esc(cn(c))}</a>`).join('')}</div><button class="ham" aria-label="Menu" aria-expanded="false" onclick="drawer(1)">☰</button></div></nav>
  <div id="subnav"></div></header>
@@ -231,14 +233,14 @@ async function shell(inner,active){
  <form class="dsr" onsubmit="event.preventDefault();drawer(0);go(P()+'s/'+encodeURIComponent(this.q.value))"><input name="q" required placeholder="${t('search')}…" aria-label="${t('search')}"><button class="btn">⌕</button></form>
  <div class="accr"><a href="${P()}">${t('home')}</a></div>${CATS.slice(0,7).map(drawerCat).join('')}${CATS.length>7?`<div class="dh">${L==='ur'?'مزید زمرے':'More categories'}</div>`+CATS.slice(7).map(drawerCat).join(''):''}
  <a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a><a href="${P()}support">❤ ${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</a><a href="${P()}newsletter">${t('sub')}</a>
- <p><button class="btn g" onclick="setLang('${L==='en'?'ur':'en'}')">${L==='en'?'اردو':'English'}</button></p></div></div>
+ <p><button class="btn g" onclick="langMenu()">🌐 Language</button></p></div></div>
  <div id="secband"></div>
  <main class="w" id="main">${adSlot('header')}${inner}</main>
  <footer><div class="w"><div class="cols"><div><div class="logo">BAAM <i>360</i></div><p class="meta">${L==='ur'?'علم بغیر سرحدوں کے':'Knowledge Without Borders'} — ${L==='ur'?'انگریزی اور اردو میں خبریں، تعلیم اور معلومات۔':'News, education and knowledge in English and Urdu.'}</p><p class="follow">${social}</p></div>
  <div><h5>${L==='ur'?'ادارہ':'Company'}</h5><ul><li><a href="${P()}p/about">${L==='ur'?'ہمارے بارے میں':'About Us'}</a></li><li><a href="${P()}p/contact">${L==='ur'?'رابطہ':'Contact Us'}</a></li><li><a href="${P()}p/editorial-policy">${L==='ur'?'ادارتی پالیسی':'Editorial Policy'}</a></li><li><a href="${P()}p/corrections">${L==='ur'?'اصلاحات':'Corrections'}</a></li><li><a href="${P()}support"><b>❤ ${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</b></a></li></ul></div>
  <div><h5>${L==='ur'?'قانونی':'Legal'}</h5><ul><li><a href="${P()}p/privacy">${L==='ur'?'پرائیویسی پالیسی':'Privacy Policy'}</a></li><li><a href="${P()}p/disclaimer">${L==='ur'?'دستبرداری':'Disclaimer'}</a></li><li><a href="${P()}p/terms">${L==='ur'?'شرائط':'Terms and Conditions'}</a></li></ul></div>
  <div><h5>${L==='ur'?'مزید':'Explore'}</h5><ul><li><a href="${P()}">${t('latest')}</a></li><li><a href="${P()}popular">${t('trend')}</a></li><li><a href="${P()}newsletter">${L==='ur'?'نیوز لیٹر':'Newsletter'}</a></li></ul></div></div>
- ${adSlot('footer')}<p class="meta">© ${new Date().getFullYear()} BAAM 360</p></div></footer>${fab()}`;
+ ${adSlot('footer')}<p class="meta">© ${new Date().getFullYear()} BAAM 360</p><p class="meta" id="gtattr" hidden>Translated automatically by Google Translate.</p></div></footer>${fab()}`;
  window.scrollTo(0,0);loadAds();loadTicker()}
 async function loadTicker(){try{let rows=await posts(L,q=>q.eq('posts.is_breaking',true));const flagged=rows.length>0;if(!flagged)rows=await posts(L);const br=rows.sort((x,y)=>new Date(y.posts.published_at)-new Date(x.posts.published_at)).slice(0,8),t=$('#tick');if(!t)return;
  if(!br.length){t.hidden=true;return}t.hidden=false;const lab=t.querySelector('b');if(lab)lab.textContent=flagged?T[L].breaking:(L==='ur'?'تازہ':'Latest');$('#tk').innerHTML=br.map(r=>`<a href="${href(r)}">${esc(r.title)}</a>`).join(' &nbsp;•&nbsp; ')}catch(e){}}
@@ -376,14 +378,13 @@ async function admin(sub){await shell('<p>…</p>');const{data:{session}}=await 
  let body='';
  if(sub==='new'||sub?.startsWith('edit/'))return editor(nav,sub.split('/')[1],ed);
  if(sub?.startsWith('pages/')&&ROLES.includes('main_admin'))return pageEd(nav,sub.split('/')[1]);
- if(sub==='support'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','support').maybeSingle(),v=(sv&&sv.value)||{},lk=v.links||{};
-  const K=[['m1','Monthly $1'],['m2','Monthly $2'],['m5','Monthly $5'],['m10','Monthly $10'],['o1','One time $1'],['o2','One time $2'],['o5','One time $5'],['o10','One time $10'],['y10','Yearly $10'],['y20','Yearly $20'],['y30','Yearly $30'],['y40','Yearly $40']];
-  body=`<h2>Support us</h2><p class="meta" style="max-width:720px">Readers see a small "Support us / Not now" pop-up at the bottom after about 20 seconds (once per visit, and not again for 14 days after "Not now"). "Support us" opens the <a href="/support" target="_blank">/support</a> page. The page text can be edited in Admin &rarr; Pages (page "support"). <b>Card numbers are never typed on this site:</b> card payment opens your payment provider's own secure page. The pop-up only appears when at least one payment method below is filled in.</p>
-  <label><input type="checkbox" id="spon" ${v.on?'checked':''}> Show the pop-up and the support page to readers</label>
-  <h3>Bank transfer details</h3><textarea id="spbk" rows="6" placeholder="Account title:&#10;Bank:&#10;IBAN / account number:&#10;SWIFT / BIC:&#10;Branch:">${esc(v.bank||'')}</textarea>
-  <h3>Card payment links</h3><p class="meta">One link per option, created in your payment provider (for example a payment link or subscription link). Leave an option empty if you do not offer it.</p>
-  <div style="display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">${K.map(k=>`<label>${k[1]}<input id="sl_${k[0]}" placeholder="https://…" value="${esc(lk[k[0]]||'')}" style="width:100%"></label>`).join('')}</div>
-  <h3>Note shown with the bank details</h3><textarea id="spnt" rows="2" placeholder="e.g. After sending, email the receipt to us so we can thank you.">${esc(v.note||'')}</textarea><p><button class="btn" onclick="saveSupport()">Save</button></p>`}
+ if(sub==='support'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','support').maybeSingle(),v=(sv&&sv.value)||{};window.__qrs=(v.qrs||[]).map(x=>({...x}));
+  body=`<h2>Support us</h2><p class="meta" style="max-width:720px">Readers see a small "Support us / Not now" bar at the bottom after about 5 seconds (once per visit; not again for 14 days after "Not now"). "Support us" opens <a href="/support" target="_blank">/support</a>. Edit that page's text in Admin &rarr; Pages (page "support"). The bar only appears when you add at least one QR code or bank detail below.</p>
+  <label><input type="checkbox" id="spon" ${v.on?'checked':''}> Show the pop-up and the support page</label>
+  <h3>Payment QR codes</h3><p class="meta" style="max-width:720px">Upload the QR image of your payment account (for example your bank app, Easypaisa or JazzCash). Readers scan it in their own app and pay. Give each QR a short label.</p><div id="qrl"></div><p><input type="file" id="qrf" accept="image/jpeg,image/png,image/webp"></p>
+  <h3>Exchange rate (optional)</h3><input id="sprt" type="number" min="0" step="any" placeholder="Rs per US$1, e.g. 280" value="${esc(v.rate||'')}"><p class="meta">If filled, readers also see an approximate rupee amount, so they know what to pay on a rupee QR.</p>
+  <h3>Bank transfer details (optional)</h3><textarea id="spbk" rows="5" placeholder="Account title:&#10;Bank:&#10;IBAN / account number:">${esc(v.bank||'')}</textarea>
+  <h3>Note shown with the payment details</h3><textarea id="spnt" rows="2" placeholder="e.g. After paying, email us the receipt so we can thank you.">${esc(v.note||'')}</textarea><p><button class="btn" onclick="saveSupport()">Save</button></p>`;setTimeout(()=>{qrRender();const f=$('#qrf');if(f)f.onchange=qrUpload})}
  else if(sub==='live'&&ROLES.includes('main_admin')){const{data:sv}=await sb.from('site_settings').select('value').eq('key','live').maybeSingle(),v=(sv&&sv.value)||{};
   body=`<h2>Live</h2><p class="meta" style="max-width:720px">The <b>Live</b> section sits at the top of the home page, in place of the featured story. It disappears by itself when nothing is live.</p>
   <h3>1. Manual link</h3><label><input type="checkbox" id="lvon" ${v.on?'checked':''}> Show this live stream now</label><div style="display:grid;gap:8px;max-width:560px;margin:8px 0"><input id="lvu" placeholder="YouTube live link (watch?v=… or youtu.be/… or /live/…)" value="${esc(v.url||'')}"><input id="lvtt" maxlength="120" placeholder="Title shown above the player" value="${esc(v.title||'')}"></div>
@@ -443,7 +444,7 @@ async function dlSitemap(){try{const base=BASE();const{data:cats}=await sb.from(
  const now=new Date(),E=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;'),u=(q,d)=>`<url><loc>${E(base+q)}</loc>${d?`<lastmod>${d.slice(0,10)}</lastmod>`:''}</url>`;
  const vis=q=>(q.status==='published'&&(!q.published_at||new Date(q.published_at)<=now))||(q.status==='scheduled'&&new Date(q.publish_at)<=now);
  const aids=[...new Set((tr||[]).filter(r=>vis(r.posts)).map(r=>r.posts.author_id))].filter(Boolean);const{data:au}=aids.length?await sb.from('profiles').select('slug').in('id',aids):{data:[]};
- const list=[u('/'),u('/ur/'),...(cats||[]).flatMap(c=>[u('/'+c.slug),u('/ur/'+c.slug)]),...(subs||[]).flatMap(x=>x.categories?[u('/'+x.categories.slug+'/'+x.slug),u('/ur/'+x.categories.slug+'/'+x.slug)]:[]),...['about','contact','privacy','disclaimer','terms','editorial-policy','corrections'].map(x=>u('/p/'+x)),...(au||[]).filter(x=>x.slug).flatMap(x=>[u('/author/'+x.slug),u('/ur/author/'+x.slug)]),...(tr||[]).filter(r=>vis(r.posts)&&r.posts.categories).map(r=>u(PL(r.lang)+r.posts.categories.slug+'/'+encodeURIComponent(r.slug),r.updated_at))];
+ const list=[u('/'),...(cats||[]).flatMap(c=>[u('/'+c.slug)]),...(subs||[]).flatMap(x=>x.categories?[u('/'+x.categories.slug+'/'+x.slug)]:[]),...['about','contact','privacy','disclaimer','terms','editorial-policy','corrections'].map(x=>u('/p/'+x)),...(au||[]).filter(x=>x.slug).flatMap(x=>[u('/author/'+x.slug)]),...(tr||[]).filter(r=>vis(r.posts)&&r.posts.categories&&r.lang==='en').map(r=>u(PL(r.lang)+r.posts.categories.slug+'/'+encodeURIComponent(r.slug),r.updated_at))];
  const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${list.join('\n')}\n</urlset>`;
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([xml],{type:'application/xml'}));a.download='sitemap.xml';a.click();toast('sitemap.xml ready ('+list.length+' URLs)')}catch(e){toast(e.message,1)}}
 function scRender(){const e=$('#sl');if(!e)return;e.innerHTML=window.__sc.map((x,i)=>{const h=((x.code||'').match(/https?:\/\/([^\/'"\s)]+)/)||[])[1];return `<div style="border:1px solid var(--ln);border-radius:10px;padding:12px;margin:12px 0"><div class="f"><input id="sn_${i}" value="${esc(x.name)}" placeholder="Name"><label><input type="checkbox" id="se_${i}" ${x.enabled?'checked':''}> Live</label><button class="btn g" onclick="scDel(${i})">Delete</button></div><p class="meta" style="margin:6px 0">${x.enabled?'● Live on every page':'○ Off'}${h?' · loads from <b>'+esc(h)+'</b>':''}</p><textarea id="sc_${i}" rows="5">${esc(x.code||'')}</textarea></div>`}).join('')||'<p class="meta">No scripts installed.</p>'}
@@ -473,11 +474,23 @@ async function srcDraft(){const ids=[...document.querySelectorAll('.sk:checked')
 async function liveSave(){const ch=$('#lvc').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a.length>=2&&/^UC[\w-]{20,}$/.test(a[1])).map(a=>({name:a[0].slice(0,40)||'Live',id:a[1]})).slice(0,2),url=$('#lvu').value.trim();
  if(url&&!/(?:v=|youtu\.be\/|\/live\/|\/embed\/|\/shorts\/)[\w-]{11}/.test(url))return toast('That does not look like a YouTube link',1);
  const{error}=await sb.from('site_settings').upsert({key:'live',value:{on:$('#lvon').checked,url,title:$('#lvtt').value.trim(),channels:ch}},{onConflict:'key'});error?toast(error.message,1):toast('Saved ✓ — the home page updates within 2 minutes')}
+const LANGS=[['en','English','English'],['ur','اردو','Urdu'],['hi','हिन्दी','Hindi'],['ar','العربية','Arabic'],['fr','Français','French'],['es','Español','Spanish'],['pt','Português','Portuguese'],['ru','Русский','Russian'],['de','Deutsch','German'],['zh-CN','中文','Chinese'],['bn','বাংলা','Bengali'],['id','Bahasa Indonesia','Indonesian'],['tr','Türkçe','Turkish'],['fa','فارسی','Persian'],['ja','日本語','Japanese'],['it','Italiano','Italian']];
+function applyDir(c){const r=['ur','ar','fa'].includes(c);document.documentElement.dir=r?'rtl':'ltr';document.documentElement.lang=c||'en'}
+function langMenu(){if(document.getElementById('lgm'))return;const cur=localStorage.getItem('gk_tr')||'en',d=document.createElement('div');d.id='lgm';d.className='lgm';d.onclick=e=>{if(e.target===d)d.remove()};
+ d.innerHTML=`<div class="lgp notranslate" translate="no"><div class="lgh"><b>🌐 Language</b><button class="ic" aria-label="Close" onclick="document.getElementById('lgm').remove()">✕</button></div><div class="lgg">${LANGS.map(x=>`<button class="${x[0]===cur?'on':''}" onclick="setTr('${x[0]}')"><span>${x[1]}</span><small>${x[2]}</small></button>`).join('')}</div><p class="meta" style="font-size:12px;margin:10px 0 0">Pages are translated automatically by Google Translate, so some wording may not be perfect. The original language is English.</p></div>`;document.body.append(d)}
+function clearGt(){const h=location.hostname,b=h.replace(/^www\./,'');['',';domain='+h,';domain=.'+b].forEach(x=>document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+x)}
+function setTr(c){const m=document.getElementById('lgm');if(m)m.remove();localStorage.setItem('gk_tr',c);if(c==='en'){clearGt();window.__tl=null;location.reload();return}applyTr(c)}
+function loadGT(){return new Promise(res=>{if(document.querySelector('.goog-te-combo'))return res();window.gtInit=()=>{try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false,includedLanguages:LANGS.map(x=>x[0]).filter(x=>x!=='en').join(',')},'google_translate_element')}catch(e){}const t=setInterval(()=>{if(document.querySelector('.goog-te-combo')){clearInterval(t);res()}},100)};
+ if(!document.getElementById('gtjs')){const sc=document.createElement('script');sc.id='gtjs';sc.async=true;sc.src='https://translate.google.com/translate_a/element.js?cb=gtInit';document.head.append(sc)}})}
+function pickGT(c){const e=document.querySelector('.goog-te-combo');if(!e)return;e.value=c;e.dispatchEvent(new Event('change'))}
+function applyTr(c){window.__tl=c;applyDir(c);loadGT().then(()=>pickGT(c));trHook()}
+function trHook(){if(!window.__tl)return;const a=document.getElementById('gtattr');if(a)a.hidden=false;clearTimeout(window.__rt);window.__rt=setTimeout(()=>pickGT(window.__tl),800)}
+function trBoot(){const c=localStorage.getItem('gk_tr');if(c&&c!=='en'&&!/^\/admin/.test(location.pathname)){setTimeout(()=>applyTr(c),500)}}
 const SUPDEF={en:{t:'Support BAAM 360',b:'<p>We are not a business empire, and we are not a company with millions of dollars behind us. BAAM 360 is a small, independent English and Urdu magazine, and it relies on its readers.</p><p>Every article stays free to read for everyone. If you value what we publish and can spare a little, your support helps us keep writing, pay for the running of the website, and bring you more news, explainers and analysis.</p><p>Supporting us is completely voluntary. Whether you give or not, you are always welcome here.</p>'},
  ur:{t:'بام 360 کا ساتھ دیں',b:'<p>ہم کوئی کاروباری سلطنت نہیں ہیں اور نہ ہی ہمارے پیچھے لاکھوں ڈالر کی کوئی کمپنی ہے۔ بام 360 ایک چھوٹا، آزاد انگریزی اور اردو میگزین ہے اور اس کا انحصار اپنے قارئین پر ہے۔</p><p>ہر مضمون سب کے لیے مفت رہتا ہے۔ اگر آپ ہماری تحریریں پسند کرتے ہیں اور تھوڑا حصہ ڈال سکتے ہیں تو آپ کا ساتھ ہمیں لکھتے رہنے، ویب سائٹ کے اخراجات پورے کرنے اور آپ تک مزید خبریں، وضاحتیں اور تجزیے پہنچانے میں مدد دیتا ہے۔</p><p>ہمارا ساتھ دینا مکمل طور پر اختیاری ہے۔ آپ دیں یا نہ دیں، آپ کا یہاں ہمیشہ خیرمقدم ہے۔</p>'}};
 const SUPAMT={m:[1,2,5,10],o:[1,2,5,10],y:[10,20,30,40]};
 async function supInit(){if(window.__supDone)return;window.__supDone=1;try{const{data}=await sb.from('site_settings').select('value').eq('key','support').maybeSingle(),v=(data&&data.value)||{};
- if(!v.on||!(v.bank||Object.values(v.links||{}).some(Boolean)))return;const st=JSON.parse(localStorage.getItem('gk_sup')||'null');if(st&&Date.now()<st.until)return;setTimeout(supShow,20000)}catch(e){}}
+ if(!v.on||!(v.bank||(v.qrs&&v.qrs.length)))return;const st=JSON.parse(localStorage.getItem('gk_sup')||'null');if(st&&Date.now()<st.until)return;setTimeout(supShow,5000)}catch(e){}}
 function supShow(){if(sessionStorage.getItem('gk_sup_s')||/^\/(ur\/)?(admin|support)/.test(location.pathname)||document.getElementById('sup'))return;sessionStorage.setItem('gk_sup_s','1');
  const d=document.createElement('div');d.id='sup';d.className='sup';d.setAttribute('role','dialog');d.setAttribute('aria-label','Support');
  d.innerHTML=`<div class="sup-in"><div><b>${L==='ur'?'بام 360 کی مدد کریں':'Support BAAM 360'}</b><p>${L==='ur'?'ہماری خبریں سب کے لیے مفت ہیں اور اس کا انحصار آپ جیسے قارئین پر ہے۔ کیا آپ ہمارا ساتھ دیں گے؟':'Our journalism is free for everyone because readers like you keep it going. Would you support us?'}</p></div><div class="sup-b"><button class="btn" onclick="supYes()">${L==='ur'?'ہمارا ساتھ دیں':'Support us'}</button><button class="btn g" onclick="supClose(14)">${L==='ur'?'ابھی نہیں':'Not now'}</button></div></div>`;
@@ -490,18 +503,24 @@ async function supportPage(){await shell('<p>Loading…</p>');const[{data:pg},{d
  $('#main').innerHTML=`<div class="art"><h1>${esc(title)}</h1><div class="body">${linkify(clean(body))}</div><div class="spbox">
   <h2>${ur?'کتنی بار؟':'How often?'}</h2><div class="spf">${[['m',ur?'ماہانہ':'Monthly'],['o',ur?'ایک بار':'One time'],['y',ur?'سالانہ':'Yearly']].map(x=>`<button data-f="${x[0]}" onclick="supSel('${x[0]}')">${x[1]}</button>`).join('')}</div>
   <h2>${ur?'رقم (امریکی ڈالر)':'Amount (US dollars)'}</h2><div class="spa" id="spa"></div>
-  <h2>${ur?'آپ کیسے ادا کرنا چاہیں گے؟':'How would you like to pay?'}</h2><div class="spm"><button onclick="supCard()">💳 ${ur?'کارڈ سے ادائیگی':'Card payment'}</button><button onclick="supBank()">🏦 ${ur?'بینک ٹرانسفر':'Bank transfer'}</button></div><div class="spd" id="spd"></div>
+  <h2>${ur?'آپ کیسے ادا کرنا چاہیں گے؟':'How would you like to pay?'}</h2><div class="spm"><button onclick="supQr()">📱 ${ur?'کیو آر کوڈ سکین کریں':'Scan QR code'}</button><button onclick="supBank()">🏦 ${ur?'بینک ٹرانسفر':'Bank transfer'}</button></div><div class="spd" id="spd"></div>
   <p class="meta" style="font-size:13px">${ur?'آپ کا تعاون اختیاری ہے اور اس سے مضامین پڑھنے میں کوئی فرق نہیں پڑتا۔':'Support is voluntary. Reading BAAM 360 stays free either way.'}</p></div></div>`;supSel('m',5)}
 function supSel(f,a){const s=window.__sp;s.f=f;const am=SUPAMT[f];s.a=am.includes(a)?a:am[1];const ur=L==='ur',per={m:ur?' / ماہ':' / month',o:'',y:ur?' / سال':' / year'}[f];
  document.querySelectorAll('.spf button').forEach(b=>b.classList.toggle('on',b.dataset.f===f));
  $('#spa').innerHTML=am.map(x=>`<button class="${x===s.a?'on':''}" onclick="supSel('${f}',${x})">$${x}${per}</button>`).join('');$('#spd').innerHTML=''}
-function supCard(){const s=window.__sp,u=((window.__spv||{}).links||{})[s.f+s.a],ur=L==='ur';if(u){window.open(u,'_blank','noopener');return}
- $('#spd').innerHTML=`<p>${ur?'کارڈ سے ادائیگی ابھی اس رقم کے لیے چالو نہیں۔ براہِ کرم بینک ٹرانسفر استعمال کریں یا کچھ دیر بعد دوبارہ آئیں۔':'Card payment is not switched on for this amount yet. Please use bank transfer, or come back soon.'}</p>`}
+function supQr(){const s=window.__sp,v=window.__spv||{},q=v.qrs||[],per={m:' every month',o:' one time',y:' every year'}[s.f],pk=v.rate?' ≈ Rs '+Math.round(s.a*v.rate).toLocaleString('en-US'):'';
+ if(!q.length){$('#spd').innerHTML='<p>QR payment will be added soon. Please use bank transfer or come back later.</p>';return}
+ $('#spd').innerHTML=`<p><b>You chose: $${s.a}${per}${pk}</b></p><p>Scan a QR code with your banking or wallet app and pay${v.rate?' the rupee amount shown above':''}.${s.f==='m'?' For monthly support, please scan again each month.':s.f==='y'?' For yearly support, please scan again each year.':''}</p><div class="qrg">${q.map(x=>`<figure><img src="${esc(x.url)}" alt="${esc(x.label||'QR code')}" loading="lazy"><figcaption>${esc(x.label||'')}</figcaption></figure>`).join('')}</div>${v.note?`<p class="meta">${esc(v.note)}</p>`:''}`}
 function supBank(){const s=window.__sp,v=window.__spv||{},ur=L==='ur',w={m:ur?'ہر ماہ':'every month',o:ur?'ایک بار':'one time',y:ur?'ہر سال':'every year'}[s.f];
  if(!v.bank){$('#spd').innerHTML=`<p>${ur?'بینک کی تفصیلات جلد شامل کی جائیں گی۔':'Bank details will be added soon.'}</p>`;return}
  $('#spd').innerHTML=`<p><b>${ur?'منتخب':'You chose'}: $${s.a} ${w}</b></p><pre id="spbk">${esc(v.bank)}</pre><button class="btn g" onclick="navigator.clipboard.writeText(document.getElementById('spbk').textContent).then(()=>toast('Copied ✓'))">${ur?'تفصیلات کاپی کریں':'Copy details'}</button>${v.note?`<p class="meta">${esc(v.note)}</p>`:''}`}
-async function saveSupport(){const links={};['m1','m2','m5','m10','o1','o2','o5','o10','y10','y20','y30','y40'].forEach(k=>{const u=$('#sl_'+k).value.trim();if(u){if(!/^https:\/\//.test(u))links._bad=k;else links[k]=u}});if(links._bad)return toast('Card links must start with https://',1);
- const{error}=await sb.from('site_settings').upsert({key:'support',value:{on:$('#spon').checked,bank:$('#spbk').value.trim(),note:$('#spnt').value.trim(),links}},{onConflict:'key'});error?toast(error.message,1):toast('Saved ✓')}
+function qrRender(){const e=$('#qrl');if(!e)return;e.innerHTML=window.__qrs.map((q,i)=>`<div class="f" style="align-items:center;margin:6px 0"><img src="${esc(q.url)}" alt="" style="height:90px;border:1px solid var(--ln);border-radius:8px"><input id="ql_${i}" value="${esc(q.label||'')}" placeholder="Label, e.g. Easypaisa" maxlength="40"><button class="btn g" onclick="qrDel(${i})">Remove</button></div>`).join('')||'<p class="meta">No QR codes yet.</p>'}
+function qrSync(){window.__qrs.forEach((q,i)=>{const e=$('#ql_'+i);if(e)q.label=e.value.trim()})}
+function qrDel(i){qrSync();window.__qrs.splice(i,1);qrRender()}
+async function qrUpload(e){const f=e.target.files[0];if(!f)return;if(!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>5242880)return toast('Use a JPG, PNG or WebP under 5 MB',1);
+ const path=`${ME.id}/qr-${Date.now()}.${f.type.split('/')[1]}`;const{error}=await sb.storage.from('media').upload(path,f,{contentType:f.type});if(error)return toast(error.message,1);
+ qrSync();window.__qrs.push({label:'',url:sb.storage.from('media').getPublicUrl(path).data.publicUrl});e.target.value='';qrRender();toast('Uploaded — add a label and press Save')}
+async function saveSupport(){qrSync();const rate=parseFloat($('#sprt').value)||0;const{error}=await sb.from('site_settings').upsert({key:'support',value:{on:$('#spon').checked,bank:$('#spbk').value.trim(),note:$('#spnt').value.trim(),rate,qrs:window.__qrs.filter(q=>q.url)}},{onConflict:'key'});error?toast(error.message,1):toast('Saved ✓')}
 async function login(e){e.preventDefault();const{error}=await sb.auth.signInWithPassword({email:e.target.e.value,password:e.target.p.value});if(error)return toast(error.message,1);route()}
 async function cmod(id,s){const{error}=await sb.from('comments').update({status:s}).eq('id',id);error?toast(error.message,1):(toast('Updated'),route())}
 let dirty=false;addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
@@ -520,13 +539,13 @@ async function editor(nav,id,ed){let P={status:'draft'},tr={en:{},ur:{}};
  $('#main').innerHTML=`<div class="adm">${nav}<section><h2>${id?'Edit':'New'} article <small class="meta">(${P.status})</small></h2>${aiB}
  <div class="f"><select id="cat" onchange="fillSubs()">${opts}</select><select id="sub"></select><label><input type="checkbox" id="feat" ${P.is_featured?'checked':''} ${ed?'':'disabled'}> Featured</label><label><input type="checkbox" id="brk" ${P.is_breaking?'checked':''} ${ed?'':'disabled'}> Breaking</label></div>
  <div class="f" style="margin:8px 0"><input type="file" id="fi" accept="image/jpeg,image/png,image/webp,image/gif"><input id="alt" placeholder="Image alt text" value="${esc(P.image_alt)}"><input id="img" type="hidden" value="${esc(P.featured_image)}"><img id="fprev" alt="" src="${esc(P.featured_image||'')}" style="height:48px;border-radius:6px;${P.featured_image?'':'display:none'}"><span class="meta" id="imgn">${P.featured_image?'Featured image (used for English and Urdu)':'Featured image is shared by English and Urdu'}</span></div>
- <div class="f"><button class="btn g" onclick="document.getElementById('p_en').hidden=0;document.getElementById('p_ur').hidden=1">English</button><button class="btn g" onclick="document.getElementById('p_ur').hidden=0;document.getElementById('p_en').hidden=1">اردو</button></div>${pane('en')}${pane('ur')}
+ ${pane('en')}
  <div class="f" style="margin-top:12px"><button class="btn g" onclick="savePost('${id||''}')">Save draft</button><button class="btn" onclick="savePost('${id||''}','pending_review')">Submit for review</button>
  ${ed?`<button class="btn" onclick="savePost('${id||''}','approved')">Approve</button><button class="btn" onclick="savePost('${id||''}','published')">Publish</button><input type="datetime-local" id="sched"><button class="btn g" onclick="savePost('${id||''}','scheduled')">Schedule</button><button class="btn g" onclick="savePost('${id||''}','archived')">Archive</button><button class="btn g" onclick="savePost('${id||''}','changes_requested')">Request changes</button>`:''}</div></section></div>`;
  window.__prefill=null;window.__aiNotes=null;fillSubs(P.subcategory_id);$('#fi').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(f.size>5242880)return toast('Max 5 MB',1);const path=`${ME.id}/${Date.now()}-${f.name.replace(/[^\w.-]/g,'_')}`;
   const{error}=await sb.storage.from('media').upload(path,f,{contentType:f.type});if(error)return toast(error.message,1);const url=sb.storage.from('media').getPublicUrl(path).data.publicUrl;$('#img').value=url;$('#imgn').textContent='Uploaded ✓ (used for English and Urdu)';$('#fprev').src=url;$('#fprev').style.display='';
   await sb.from('media').insert({path,url,mime:f.type,size_bytes:f.size,uploaded_by:ME.id,alt_en:$('#alt').value});dirty=true};
- if(!id)window.__as=setInterval(()=>{if(!$('#t_en')){clearInterval(window.__as);return}localStorage.setItem('gk_draft',JSON.stringify({tr:{en:{title:$('#t_en').value,slug:$('#s_en').value,excerpt:$('#x_en').value,body:$('#b_en').innerHTML},ur:{title:$('#t_ur').value,slug:$('#s_ur').value,excerpt:$('#x_ur').value,body:$('#b_ur').innerHTML}}}))},10000);
+ if(!id)window.__as=setInterval(()=>{if(!$('#t_en')){clearInterval(window.__as);return}localStorage.setItem('gk_draft',JSON.stringify({tr:{en:{title:$('#t_en').value,slug:$('#s_en').value,excerpt:$('#x_en').value,body:$('#b_en').innerHTML},ur:{}}}))},10000);
  document.querySelectorAll('#main input,#main textarea,#main select').forEach(i=>i.addEventListener('input',()=>dirty=true))}
 const __rng={};
 document.addEventListener('selectionchange',()=>{const s=getSelection();if(!s.rangeCount)return;const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);const e=n&&n.closest&&n.closest('.ed');if(e)__rng[e.id]=s.getRangeAt(0).cloneRange()});
@@ -547,7 +566,7 @@ async function savePost(id,status){try{
  if(status==='scheduled'){const v=$('#sched').value;if(!v)return toast('Pick a date and time',1);row.publish_at=new Date(v).toISOString()}
  let cur=id?(await sb.from('posts').select('status').eq('id',id).single()).data.status:null;
  if(!id){const{data,error}=await sb.from('posts').insert({...row,author_id:ME.id}).select().single();if(error)throw error;id=data.id;cur='draft'}else{const{error}=await sb.from('posts').update(row).eq('id',id);if(error)throw error}
- for(const l of['en','ur']){const title=$('#t_'+l).value.trim();if(!title)continue;const sl=slug($('#s_'+l).value||title)||('post-'+id.slice(0,8));
+ for(const l of['en']){const title=$('#t_'+l).value.trim();if(!title)continue;const sl=slug($('#s_'+l).value||title)||('post-'+id.slice(0,8));
   const body=clean($('#b_'+l).innerHTML);const{error}=await sb.from('post_translations').upsert({post_id:id,lang:l,title,slug:sl,excerpt:$('#x_'+l).value,body,seo_title:$('#st_'+l).value,meta_description:$('#sm_'+l).value},{onConflict:'post_id,lang'});if(error)throw error;
   await sb.from('post_revisions').insert({post_id:id,lang:l,title,body,edited_by:ME.id})}
  if(status&&status!==cur){const{error}=await sb.from('posts').update({status,...(row.publish_at?{publish_at:row.publish_at}:{})}).eq('id',id);if(error)throw error}
@@ -556,7 +575,7 @@ async function savePost(id,status){try{
 // ---------- router ----------
 function showErr(m){const a=$('#app');if(a&&!a.children.length)a.innerHTML='<div style="padding:40px;font-family:sans-serif;max-width:640px;margin:auto"><h2>Something went wrong</h2><pre style="white-space:pre-wrap;background:#f3f4f6;padding:12px;border-radius:8px">'+esc(m)+'</pre><p><button onclick="location.reload()">Retry</button> <a href="/">Home</a></p></div>'}
 addEventListener('unhandledrejection',e=>showErr(String((e.reason&&e.reason.message)||e.reason)));addEventListener('error',e=>showErr(e.message));
-async function route(){document.body.style.overflow='';applyTheme(null);
+async function route(){document.body.style.overflow='';applyTheme(null);if(/^\/ur(\/|$)/.test(location.pathname))history.replaceState(null,'',(location.pathname.replace(/^\/ur(?=\/|$)/,'')||'/')+location.search);
  const dec=x=>{try{return decodeURIComponent(x)}catch(e){return x}};
  try{
  if(location.hash.startsWith('#/')){ // legacy hash URLs -> clean URLs
@@ -568,7 +587,7 @@ async function route(){document.body.style.overflow='';applyTheme(null);
   history.replaceState(null,'',path)}
  const seg=location.pathname.split('/').filter(Boolean).map(dec);let lang='en';if(seg[0]==='ur'){lang='ur';seg.shift()}
  const isAd=seg[0]==='admin';if(!isAd)L=lang;
- document.documentElement.lang=L;document.documentElement.dir=L==='ur'?'rtl':'ltr';
+ applyDir(window.__tl||'en');
  await ensureCats();R={seg,admin:isAd,type:'other'};const q=new URLSearchParams(location.search);
  if(!seg.length){R.type='home';return home()}
  if(isAd)return admin(seg.slice(1).join('/'));
@@ -587,6 +606,6 @@ addEventListener('popstate',route);addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank')return;
  const h=a.getAttribute('href');if(!h.startsWith('/')||h.startsWith('//')||/\.[a-z0-9]+$/i.test(h.split('?')[0]))return;e.preventDefault();if(a.closest('.dr'))drawer(0);
  if(h===location.pathname+location.search){window.scrollTo(0,0);return}history.pushState(null,'',h);route()});
-route();supInit();
+route();supInit();trBoot();
 </script>
 </body></html>
